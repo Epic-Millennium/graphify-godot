@@ -1,6 +1,8 @@
 MIT License
 
-Copyright (c) 2026 Safi Shamsi
+Copyright (c) 2026 Safi Shamsi (upstream graphify)
+Copyright (c) 2026 Bruno Hidalgo (GDScript / Godot backend, via graphify-godot)
+Copyright (c) 2026 Epic Millennium (GDScript backend port onto graphify v0.9.23)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

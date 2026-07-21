@@ -53,6 +53,7 @@ from graphify.extractors.sql import extract_sql  # noqa: F401
 from graphify.extractors.terraform import extract_terraform  # noqa: F401
 from graphify.extractors.verilog import extract_verilog  # noqa: F401
 from graphify.extractors.zig import extract_zig  # noqa: F401
+from graphify.extractors.gdscript import extract_gdscript, extract_gd_scene, extract_tscn, extract_tres  # noqa: F401
 from graphify.security import sanitize_metadata
 from graphify.paths import disambiguate_ambiguous_candidates
 
@@ -1878,6 +1879,7 @@ _LANG_FAMILY_BY_EXT: dict[str, str] = {
     ".ex": "elixir", ".exs": "elixir",
     ".jl": "julia",
     ".dart": "dart",
+    ".gd": "gdscript", ".tscn": "gdscript", ".tres": "gdscript",
     ".sh": "shell", ".bash": "shell",
     ".ps1": "powershell", ".psm1": "powershell", ".psd1": "powershell",
 }
@@ -3980,6 +3982,9 @@ _DISPATCH: dict[str, Any] = {
     ".svelte": extract_svelte,
     ".astro": extract_astro,
     ".dart": extract_dart,
+    ".gd": extract_gdscript,
+    ".tscn": extract_tscn,
+    ".tres": extract_tres,
     ".v": extract_verilog,
     ".sv": extract_verilog,
     ".svh": extract_verilog,

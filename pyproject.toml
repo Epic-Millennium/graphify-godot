@@ -40,6 +40,10 @@ dependencies = [
     "tree-sitter-fortran>=0.6,<0.8",
     "tree-sitter-bash>=0.23,<0.27",
     "tree-sitter-json>=0.23,<0.26",
+    # GDScript / Godot grammar is not published as a standalone tree-sitter-*
+    # wheel; the language pack bundles it (PrestonKnopp/tree-sitter-gdscript)
+    # and exposes it via get_parser("gdscript"). See graphify/extractors/gdscript.py.
+    "tree-sitter-language-pack>=0.9",
 ]
 
 [project.urls]
